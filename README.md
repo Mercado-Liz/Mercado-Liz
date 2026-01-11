@@ -32,8 +32,8 @@
 
 ### 📫 Contáctanos:
 **Teléfono:** [Número de teléfono]  
-**Email:** [correo@supermercado.com](mailto:compreas@mercadosliz.com)  
-**Sitio web:** [https://tudominio.com](https://mercadosliz.com)
+**Email:** [compreas@mercadosliz.com](mailto:compreas@mercadosliz.com)  
+**Sitio web:** [https://mercadosliz.com](https://mercadosliz.com)
 
 ---
 
@@ -42,8 +42,8 @@
   <a href="https://facebook.com/MercadoLizGuardado" target="_blank" aria-label="Facebook">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Facebook" height="30" width="40" style="margin-right: 10px;" />
   </a>
-  <a href="https://www.linkedin.com/company/mercado-liz/about/" target="_blank" aria-label="Instagram">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linkedin.svg" alt="Instagram" height="30" width="40" style="margin-right: 10px;" />
+  <a href="https://www.linkedin.com/company/mercado-liz/about/" target="_blank" aria-label="LinkedIn">
+    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" style="margin-right: 10px;" />
   </a>
 </p>
 
